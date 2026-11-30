@@ -1,5 +1,9 @@
 # RANSOMTECT (Ransomware Detection)
 
+Group 3:
+38250017  Joanna Angelica Widjaja
+38250020  Arron Lieganda
+
 Project UAS Keamanan Data. Dataset: Zenodo Ransomware Dataset 2024
 (https://zenodo.org/records/13890887), file `Final_Dataset_without_duplicate.csv`.
 
