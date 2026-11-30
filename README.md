@@ -23,9 +23,10 @@ Proyek ini mengembangkan aplikasi berbasis web menggunakan Streamlit yang memanf
 
 ## Cara menjalankan
 ```
-pip install -r requirements.txt
-# letakkan Final_Dataset_without_duplicate.csv di folder data/
-python train.py
-python uji_fungsi.py
-streamlit run app.py
+1. Unduh dan extract folder proyek, lalu buka terminal di dalam folder itu (pastikan file app.py terlihat).
+2. Letakkan Final_Dataset_without_duplicate.csv di folder data/.
+3. Jalankan pip install -r requirements.txt. (install seluruh library yang diperlukan)
+4. Jalankan python train.py untuk melatih model.
+5. Jalankan python uji_fungsi.py untuk pengujian fungsi.
+6. Jalankan streamlit run app.py, lalu buka alamat yang tampil di browser.
 ```
