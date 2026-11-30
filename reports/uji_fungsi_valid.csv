@@ -1,0 +1,11 @@
+No,Input,Hasil diharapkan,Hasil aktual,Probabilitas ancaman,Status
+1,Baris 80 data uji,Aman (Benign),Aman (Benign),0.0467,Sesuai
+2,Baris 84 data uji,Aman (Benign),Aman (Benign),0.03,Sesuai
+3,Baris 33 data uji,Aman (Benign),Aman (Benign),0.0,Sesuai
+4,Baris 81 data uji,Aman (Benign),Aman (Benign),0.0233,Sesuai
+5,Baris 93 data uji,Aman (Benign),Aman (Benign),0.0,Sesuai
+6,Baris 180 data uji,Ancaman (Malware/Ransomware),Ancaman (Malware/Ransomware),0.9967,Sesuai
+7,Baris 184 data uji,Ancaman (Malware/Ransomware),Ancaman (Malware/Ransomware),1.0,Sesuai
+8,Baris 133 data uji,Ancaman (Malware/Ransomware),Ancaman (Malware/Ransomware),1.0,Sesuai
+9,Baris 181 data uji,Ancaman (Malware/Ransomware),Ancaman (Malware/Ransomware),1.0,Sesuai
+10,Baris 193 data uji,Ancaman (Malware/Ransomware),Ancaman (Malware/Ransomware),0.9933,Sesuai

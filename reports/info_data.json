@@ -1,0 +1,23 @@
+{
+  "jumlah_awal": 21752,
+  "jumlah_kolom_awal": 77,
+  "kolom_label": "Class",
+  "contoh_label_aman": [
+    "Benign"
+  ],
+  "contoh_label_ancaman": [
+    "Malware"
+  ],
+  "nilai_kosong": 0,
+  "duplikat_dihapus": 2240,
+  "konflik_label_dihapus": 2,
+  "fitur_konstan_dibuang": [
+    "network_threats"
+  ],
+  "jumlah_akhir": 19510,
+  "jumlah_fitur": 17,
+  "distribusi_kelas": {
+    "Ancaman (Malware/Ransomware)": 10546,
+    "Aman (Benign)": 8964
+  }
+}

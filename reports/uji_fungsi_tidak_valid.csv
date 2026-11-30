@@ -1,0 +1,7 @@
+No,Kasus,Hasil diharapkan,Hasil aktual,Status
+1,Data kosong,Ditolak dengan pesan error,Ditolak: Data kosong. Isi minimal satu baris.,Sesuai
+2,Kolom fitur hilang,Ditolak dengan pesan error,"Ditolak: 1 kolom wajib tidak ada, contoh: ['registry_read']",Sesuai
+3,Nilai teks pada kolom angka,Ditolak dengan pesan error,Ditolak: Ada nilai non-angka (teks) pada kolom fitur.,Sesuai
+4,Nilai kosong (NaN),Ditolak dengan pesan error,Ditolak: Ada nilai kosong pada kolom fitur.,Sesuai
+5,Nilai tak hingga (inf),Ditolak dengan pesan error,Ditolak: Ada nilai tak hingga (inf).,Sesuai
+6,Nilai negatif,Ditolak dengan pesan error,Ditolak: Kolom 'registry_read' tidak boleh negatif (data latih tidak punya nilai negatif).,Sesuai

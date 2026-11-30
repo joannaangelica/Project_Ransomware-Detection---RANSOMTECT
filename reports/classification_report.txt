@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+        Aman     0.9966    0.9927    0.9947      1793
+     Ancaman     0.9939    0.9972    0.9955      2109
+
+    accuracy                         0.9951      3902
+   macro avg     0.9952    0.9950    0.9951      3902
+weighted avg     0.9951    0.9951    0.9951      3902

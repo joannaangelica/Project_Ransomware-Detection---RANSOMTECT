@@ -1,0 +1,147 @@
+{
+  "model_name": "Random Forest",
+  "feature_cols": [
+    "registry_read",
+    "registry_write",
+    "registry_delete",
+    "registry_total",
+    "network_dns",
+    "network_http",
+    "network_connections",
+    "processes_malicious",
+    "processes_suspicious",
+    "processes_monitored",
+    "total_procsses",
+    "files_malicious",
+    "files_suspicious",
+    "files_text",
+    "files_unknown",
+    "dlls_calls",
+    "apis"
+  ],
+  "top_features": [
+    "processes_malicious",
+    "files_malicious",
+    "files_unknown",
+    "registry_total",
+    "files_suspicious",
+    "processes_monitored",
+    "network_dns",
+    "registry_read",
+    "network_http",
+    "files_text"
+  ],
+  "median_all": {
+    "registry_read": 376.0,
+    "registry_write": 0.0,
+    "registry_delete": 0.0,
+    "registry_total": 372.0,
+    "network_dns": 0.0,
+    "network_http": 0.0,
+    "network_connections": 3.0,
+    "processes_malicious": 1.0,
+    "processes_suspicious": 0.0,
+    "processes_monitored": 3.0,
+    "total_procsses": 37.0,
+    "files_malicious": 0.0,
+    "files_suspicious": 0.0,
+    "files_text": 0.0,
+    "files_unknown": 0.0,
+    "dlls_calls": 3.0,
+    "apis": 46.0
+  },
+  "median_aman": {
+    "processes_malicious": 0.0,
+    "files_malicious": 0.0,
+    "files_unknown": 0.0,
+    "registry_total": 37.0,
+    "files_suspicious": 0.0,
+    "processes_monitored": 1.0,
+    "network_dns": 0.0,
+    "registry_read": 51.0,
+    "network_http": 0.0,
+    "files_text": 0.0
+  },
+  "median_ancaman": {
+    "processes_malicious": 2.0,
+    "files_malicious": 1.0,
+    "files_unknown": 0.0,
+    "registry_total": 844.0,
+    "files_suspicious": 3.0,
+    "processes_monitored": 5.0,
+    "network_dns": 1.0,
+    "registry_read": 772.0,
+    "network_http": 0.0,
+    "files_text": 2.0
+  },
+  "train_min": {
+    "registry_read": 0.0,
+    "registry_write": 0.0,
+    "registry_delete": 0.0,
+    "registry_total": 0.0,
+    "network_dns": 0.0,
+    "network_http": 0.0,
+    "network_connections": 0.0,
+    "processes_malicious": 0.0,
+    "processes_suspicious": 0.0,
+    "processes_monitored": 0.0,
+    "total_procsses": 0.0,
+    "files_malicious": 0.0,
+    "files_suspicious": 0.0,
+    "files_text": 0.0,
+    "files_unknown": 0.0,
+    "dlls_calls": 0.0,
+    "apis": 0.0
+  },
+  "class_names": {
+    "0": "Aman (Benign)",
+    "1": "Ancaman (Malware/Ransomware)"
+  },
+  "metrics_test": {
+    "accuracy": 0.9951307022039979,
+    "precision": 0.9938563327032136,
+    "recall": 0.9971550497866287,
+    "f1": 0.9955029585798817,
+    "TN": 1780,
+    "FP": 13,
+    "FN": 6,
+    "TP": 2103
+  },
+  "cv": {
+    "Random Forest": {
+      "accuracy": 0.9936,
+      "precision": 0.9906,
+      "recall": 0.9976,
+      "f1": 0.9941
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9694,
+      "precision": 0.9808,
+      "recall": 0.9622,
+      "f1": 0.9711
+    }
+  },
+  "info_data": {
+    "jumlah_awal": 21752,
+    "jumlah_kolom_awal": 77,
+    "kolom_label": "Class",
+    "contoh_label_aman": [
+      "Benign"
+    ],
+    "contoh_label_ancaman": [
+      "Malware"
+    ],
+    "nilai_kosong": 0,
+    "duplikat_dihapus": 2240,
+    "konflik_label_dihapus": 2,
+    "fitur_konstan_dibuang": [
+      "network_threats"
+    ],
+    "jumlah_akhir": 19510,
+    "jumlah_fitur": 17,
+    "distribusi_kelas": {
+      "Ancaman (Malware/Ransomware)": 10546,
+      "Aman (Benign)": 8964
+    }
+  }
+}
