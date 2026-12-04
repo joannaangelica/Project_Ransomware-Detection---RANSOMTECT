@@ -7,12 +7,14 @@ Proyek ini dikembangkan menggunakan Python dan Streamlit sebagai bagian dari tug
 Ransomware merupakan jenis malware yang mengenkripsi data korban dan meminta tebusan agar data dapat diakses kembali. RansomTect dikembangkan sebagai alat bantu untuk mengidentifikasi potensi ancaman berdasarkan pola perilaku yang dipelajari dari dataset.
 
 ### Fitur Aplikasi
+```
 Deteksi Ransomware    : Mengklasifikasikan sampel menjadi Aman (Benign) atau Ancaman (Threat).
 Probabilitas Ancaman  : Menampilkan tingkat probabilitas ancaman berdasarkan hasil prediksi model.
 Rekomendasi Tindakan  : Memberikan saran berdasarkan hasil klasifikasi, seperti tetap menjaga keamanan perangkat untuk sampel aman atau melakukan pemeriksaan lebih lanjut untuk sampel terdeteksi sebagai ancaman.
 Input Data            : Mendukung pengujian melalui input manual, unggah file CSV, dan data sampel.
 Penyesuaian Threshold : Memungkinkan pengguna mengatur batas probabilitas untuk menentukan klasifikasi ancaman.
 Validasi Input        : Memeriksa kelengkapan dan validitas data sebelum proses prediksi.
+````
 
 ## 📊 Dataset
 **Ransomware Dataset 2024**
@@ -45,7 +47,6 @@ Random Forest dipilih sebagai model utama berdasarkan hasil evaluasi dan perform
 Evaluasi dilakukan menggunakan data uji terpisah sebanyak 3.902 sampel.
 
 ## 🛠️ Teknologi yang Digunakan
-
 - Python
 - Pandas
 - NumPy
@@ -106,8 +107,10 @@ Aplikasi ini **bukan pengganti antivirus atau solusi keamanan siber profesional*
 
 ## 👥 Tim Pengembang
 Dikembangkan sebagai proyek kelompok untuk mata kuliah Keamanan Data.
+```
 Group 3:
 38250017  Joanna Angelica Widjaja
 38250020  Arron Lieganda
+```
 
 **RansomTect — Machine Learning untuk Deteksi Potensi Ancaman Ransomware**
